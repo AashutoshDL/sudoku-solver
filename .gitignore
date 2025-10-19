@@ -1,0 +1,51 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# VS Code settings
+.vscode/
+
+# PyCharm settings
+.idea/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Python package distribution
+*.egg-info/
+dist/
+build/
+
+# Python test cache
+.pytest_cache/
+
+# Uvicorn reload files
+*.pid
+
+# SQLite database (if used)
+*.db
+*.sqlite3
+
+# Environment variables
+.env
+.env.*
+
+# Static files that can be regenerated
+static/
+__pycache__/
+*.pyc
